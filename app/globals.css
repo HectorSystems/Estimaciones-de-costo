@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-primary: #1A1A1A;
+  --color-accent: #0066FF;
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-border: #E5E7EB;
+  --color-bg-subtle: #F9FAFB;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-subtle text-primary;
+  }
+}
+
+.glass-panel {
+  @apply bg-white/80 backdrop-blur-md border border-border rounded-2xl shadow-sm;
+}
+
+.data-card {
+  @apply bg-white border border-border rounded-xl p-6 transition-all hover:shadow-md;
+}
+
+.btn-primary {
+  @apply bg-primary text-white px-4 py-2 rounded-lg font-medium transition-opacity hover:opacity-90 disabled:opacity-50;
+}
+
+.btn-secondary {
+  @apply bg-white border border-border text-primary px-4 py-2 rounded-lg font-medium transition-colors hover:bg-bg-subtle;
+}
